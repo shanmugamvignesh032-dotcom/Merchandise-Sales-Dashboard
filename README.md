@@ -75,5 +75,5 @@ To transform raw merchandise sales data into meaningful business insights throug
 
 ## 👨‍💻 Author
 
-Created as a Data Analytics Portfolio Project.
+S Vignesh
 
