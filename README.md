@@ -6,7 +6,9 @@ An interactive Microsoft Excel dashboard designed to analyze merchandise sales p
 
 ## 📊 Dashboard Preview
 
-![Merchandise Sales Performance Dashboard](dashboard excel.png)
+## 📊 Dashboard Preview
+
+![Merchandise Sales Performance Dashboard](dashboard-excel.webp)
 
 ## 📌 Project Overview
 
