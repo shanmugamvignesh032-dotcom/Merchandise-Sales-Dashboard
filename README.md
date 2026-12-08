@@ -3,11 +3,10 @@
 
 An interactive Microsoft Excel dashboard designed to analyze merchandise sales performance, monthly sales trends, product categories, customer ratings, buyer demographics, locations, and shipping patterns.
 
-## 📊 Dashboard Preview
 
 ## 📊 Dashboard Preview
 
-![Merchandise Sales Performance Dashboard](dashboard-excel.png)
+![Merchandise Sales Performance Dashboard](dashboard-excel.webp)
 
 ## 📌 Project Overview
 
